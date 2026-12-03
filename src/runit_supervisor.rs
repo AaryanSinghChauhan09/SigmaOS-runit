@@ -1,5 +1,5 @@
 //! runit-style Service Supervisor
-//! Inspired by runit (Void Linux), s6 (Alpine), daemontools (djb).
+//! SigmaOS-native component
 //! Provides process supervision: auto-restart, dependency ordering, logging.
 //!
 //! References:
