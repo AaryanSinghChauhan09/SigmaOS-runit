@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-runit
 - **Description:** runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision
-- **Implementation:** Rust crate — 3 source file(s), ~396 LOC
+- **Implementation:** Rust crate — 4 source file(s), ~778 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** runit: wire supervisor module; add runsvdir/sv service-dir model (2026-12-09)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
