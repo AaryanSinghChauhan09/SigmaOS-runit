@@ -1,5 +1,13 @@
-//! SigmaOS-runit — backend-dispatch library.
+//! SigmaOS-runit — service supervision (runsv/runsvdir model),
+//! backend dispatch, and the `sv` control interface.
+//!
+//! `runit_supervisor` tracks service state (up/down/finishing),
+//! restart policy, and dependency-ordered starts.
 #![forbid(unsafe_code)]
+
+pub mod runit_supervisor;
+pub mod runsvdir;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
