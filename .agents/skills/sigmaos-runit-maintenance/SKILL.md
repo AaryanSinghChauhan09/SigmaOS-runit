@@ -1,6 +1,6 @@
 ---
 name: sigmaos-runit-maintenance
-description: Maintain SigmaOS-runit (system): runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision
+description: "Maintain SigmaOS-runit (system): runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision"
 ---
 
 # SigmaOS-runit Maintenance & Parity Skill
