@@ -7,7 +7,7 @@ description = "runit init system compatibility layer with service management, ru
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-runit"]
 depends_on = []
 
 [maturity]
