@@ -4,7 +4,7 @@ runit init system compatibility layer with service management, runlevels, depend
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-runit`
 - **Maturity:** Implemented
 - **Language:** rust
 
