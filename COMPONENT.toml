@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "runit init system compatibility layer with service management, runlevels, dependency resolution, and service supervision"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
